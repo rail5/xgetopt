@@ -1,5 +1,8 @@
 # XGetOpt
 
+> [!CAUTION]
+> XGetOpt has been deprecated in favor of [GXGetOpt](https://github.com/rail5/gxgetopt)
+
 XGetOpt is a simple, **header-only, constexpr-first** C++20 library for parsing command-line options.
 
 [See the wiki](../../../../../../rail5/xgetopt/wiki/) for complete documentation and examples.
